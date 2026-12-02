@@ -127,6 +127,13 @@
 ## 🌟 Related Material
 
 <details>
+  <summary>Reference Websites</summary>
+
+- [**Botstest**](https://botstest.com/) - Robot model profiles, configuration references, and robotics development resources.
+
+</details>
+
+<details>
   <summary>Research</summary>
 
 - [**Learning agile and dynamic motor skills for legged robots**](https://www.science.org/doi/10.1126/scirobotics.aau5872)
