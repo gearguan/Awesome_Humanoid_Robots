@@ -150,4 +150,5 @@
 </details>
 
 ---
+- [Entropy Robot](https://entropyrobot.com) - French-language humanoid robot directory with configuration details, manufacturers and source links.
 
