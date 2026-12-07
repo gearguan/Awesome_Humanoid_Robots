@@ -150,4 +150,5 @@
 </details>
 
 ---
+- [LookForBot](https://lookforbot.com) - Spanish-language humanoid robot directory with configuration details, manufacturers and source links.
 
